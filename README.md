@@ -57,18 +57,6 @@ Technologies used:
 
 Worked on asset registration, categorization, database management, and responsive user interfaces.
 
-## 📂 Project Structure
-
-```text
-Personal-Portfolio/
-│
-├── index.html
-├── styles.css
-├── script.js
-└── README.md
-```
-
-*Note: Include script.js only if JavaScript is maintained in a separate file.*
 
 ## ⚙️ How to Run the Project
 
